@@ -9,7 +9,7 @@ import (
 	"time"
 )
 
-func main() {
+func calculator_func() {
 	fmt.Println("========================================")
 	fmt.Println("Welcome to Software Engineering class   ")
 	fmt.Println("========================================")
@@ -21,4 +21,11 @@ func main() {
 	fmt.Println("Multiply: ", calculator.Multiply(a, b))
 	fmt.Println("Divide: ", calculator.Divide(a, b))
 	fmt.Println("========================================")
+}
+func helloHandler() {
+
+}
+
+func main() {
+
 }
